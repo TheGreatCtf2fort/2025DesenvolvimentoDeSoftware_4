@@ -1,0 +1,42 @@
+class PessoaFisica:
+    def __init__(self, cpf, nome, data_nascimento):
+        self.cpf = cpf
+        self.nome = nome
+        self.data_nascimento = data_nascimento
+
+class Cliente(PessoaFisica):
+    def __init__(self, cpf, nome, data_nascimento, endereco, contas):
+        super().__init__(cpf, nome, data_nascimento)
+        self.endereco = endereco
+        self.contas = contas
+    def realizar_transacao(conta:Conta, transacao:Transacao):
+
+    def adicionar_conta(conta:Conta):
+
+class Transacao:
+    def __init__(self, DepositoValor, DepositoSaque):
+        self.DepositoValor = DepositoValor
+        self.DepositoSaque = DepositoSaque
+
+    def registrar(conta:Conta):
+
+    def adicionar_transacao(transacao:Transacao):
+
+class Conta(Cliente):
+    def __init__(self, cpf, nome, data_nascimento, endereco, contas, saldo, numero, agencia, cliente, historico, limite, limite_saques):
+        super().__init__(cpf, nome, data_nascimento, endereco, contas)
+        self.saldo = saldo
+        self.numero = numero
+        self.agencia = agencia
+        self.cliente = cliente
+        self.historico = historico
+        self.limite = limite
+        self.limite_saques = limite_saques
+
+    def saldo():
+
+    def nova_conta(cliente:Cliente, numero:int):
+
+    def sacar(valor:float):
+
+    def depositar(valor:float):
